@@ -1,0 +1,4 @@
+version: 4.9.0
+tag: v4.9.0
+source: cloudposse/terraform-aws-eks-cluster
+registry: https://registry.terraform.io/modules/cloudposse/eks-cluster/aws/4.9.0
